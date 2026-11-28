@@ -6,10 +6,11 @@ public class Order {
     
     private static int counter = 0;
     private int id;
-    private BigDecimal amount;  //uso BigDecimal sia perchè non mi tronca il decimale
-                                //sia perchè posso confrontarlo con un valore nullo
-                                //mi accetta anche i valori scritti sotto Stringa
-                                //a differenza del Double che ha dei limiti
+    private BigDecimal amount;  /*BigDecimal evita arrotondamenti nella rappresentazione decimale
+                                e permette confronti precisi. È particolarmente adatto a importi monetari,
+                                quindi va controllato esplicitamente se è null prima di confrontarlo.
+                                private BigDecimal ammontare;
+                                */
     private Status status;
 
 
